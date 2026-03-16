@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soapenv:Envelope xmlns:soapenv="http://www.w3.org/2003/05/soap-envelope" xmlns:wsa="http://www.w3.org/2005/08/addressing" xmlns:htn="http://pms.ihotelier.com/HTNGService/services/HTNG2011BService">
+  <soapenv:Header>
+<wsa:MessageID>714824318425039772</wsa:MessageID><wsa:To>https://ifc.eu.stayntouch.com/ota/travel_click/2011b</wsa:To><wsa:ReplyTo><wsa:Address>http://www.w3.org/2005/08/addressing/anonymous</wsa:Address></wsa:ReplyTo><wsa:Action>http://htng.org/2011B/HTNG2011B_SubmitResult</wsa:Action>
+</soapenv:Header>
+<soapenv:Body>
+<OTA_HotelResNotifRQ xmlns="http://www.opentravel.org/OTA/2003/05" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opentravel.org/OTA/2003/05 OTA_HotelResNotifRQ.xsd" Version="1.003" EchoToken="714824318425039772" TimeStamp="2026-03-16T02:15:42" ResStatus="Commit" PrimaryLangID="EN">
+   <POS>
+      <Source>
+         <RequestorID Type="14" ID="Travelclick"/>
+         <BookingChannel Type="1" Primary="1">
+            <CompanyName Code="SABRE">SABRE</CompanyName>
+         </BookingChannel>
+      </Source>
+      <Source>
+         <BookingChannel Type="5" Primary="0">
+            <CompanyName Code="TC">Travelclick</CompanyName>
+         </BookingChannel>
+      </Source>
+   </POS>
+   <HotelReservations>
+      <HotelReservation CreatorID="Travelclick" CreateDateTime="2026-03-16T12:00:00" ResStatus="Reserved">
+         <UniqueID ID="1055984656" Type="14"/>
+         <RoomStays>
+            <RoomStay MarketCode="" SourceOfBusiness="SABRE">
+               <RatePlans>
+                  <RatePlan RatePlanCode="NCFCDA"/>
+               </RatePlans>
+               <RoomRates>
+                  <RoomRate RoomTypeCode="DR" NumberOfUnits="1" RatePlanCode="NCFCDA" RatePlanCategory="NEGOTIATED">
+                     <Rates>
+                        <Rate EffectiveDate="2026-03-29" ExpireDate="2026-03-30" RateTimeUnit="DAY" UnitMultiplier="1">
+                           <Base AmountAfterTax="71.1" CurrencyCode="GBP">
+                              <Taxes Amount="0.0" CurrencyCode="GBP"/>
+                           </Base>
+                        </Rate>
+                     </Rates>
+                  </RoomRate>
+               </RoomRates>
+               <GuestCounts IsPerRoom="1">
+                  <GuestCount AgeQualifyingCode="10" Count="1"/>
+               </GuestCounts>
+               <TimeSpan Start="2026-03-29" End="2026-03-30"/>
+               <Guarantee GuaranteeCode="NONE" GuaranteeType="None">
+                  <GuaranteesAccepted>
+                     <GuaranteeAccepted>
+                        <PaymentCard CardType="1" CardCode="VI" CardNumber=[FILTERED] ExpireDate="0727">
+                           <CardHolderName>SG TECHNIP SINGAPORE PTE</CardHolderName>
+                        </PaymentCard>
+                     </GuaranteeAccepted>
+                  </GuaranteesAccepted>
+                  <GuaranteeDescription>
+                     <Text>GTE REQUIRED AT TIME OF BOOKING BY IATA OR CC FULL PAYMENT TAKEN AT LOCAL TIME ON ARRIVAL DAY</Text>
+                  </GuaranteeDescription>
+               </Guarantee>
+               <Total AmountAfterTax="71.1" CurrencyCode="GBP">
+                  <Taxes Amount="0.0" CurrencyCode="GBP"/>
+               </Total>
+               <BasicPropertyInfo HotelCode="607450"/>
+               <ResGuestRPHs>
+                  <ResGuestRPH RPH="0"/>
+               </ResGuestRPHs>
+               <Comments>
+                  <Comment Name="RESERVATION" GuestViewable="1">
+                     <Text>*H01*</Text>
+                  </Comment>
+                  <Comment Name="RESERVATION" GuestViewable="1">
+                     <Text>AA</Text>
+                  </Comment>
+               </Comments>
+            </RoomStay>
+         </RoomStays>
+         <ResGuests>
+            <ResGuest ResGuestRPH="0" PrimaryIndicator="1">
+               <Profiles>
+                  <ProfileInfo>
+                     <UniqueID ID="2640646971" Type="1" ID_Context="Customer"/>
+                     <Profile ProfileType="1" ShareAllMarketInd="No" ShareAllOptOutInd="Yes">
+                        <Customer>
+                           <PersonName>
+                              <NamePrefix/>
+                              <GivenName>PHILIP</GivenName>
+                              <Surname>WILKINSON</Surname>
+                           </PersonName>
+                           <Telephone/>
+                           <Address Type="1">
+                              <StateProv/>
+                              <CountryName Code=""/>
+                           </Address>
+                        </Customer>
+                     </Profile>
+                  </ProfileInfo>
+                  <ProfileInfo>
+                     <UniqueID ID="91264250" Type="5" ID_Context="IATA"/>
+                     <Profile ProfileType="4">
+                        <CompanyInfo>
+                           <CompanyName>CWT</CompanyName>
+                           <AddressInfo>
+                              <AddressLine>3RD FLOOR,40 BANK STREET</AddressLine>
+                              <CityName>LONDON</CityName>
+                              <PostalCode>E14 5NR</PostalCode>
+                              <StateProv/>
+                              <CountryName Code="GB">UNITED KINGDOM</CountryName>
+                           </AddressInfo>
+                           <TelephoneInfo PhoneLocationType="7" PhoneTechType="1" PhoneNumber="-2033530253  " FormattedInd="1"/>
+                           <TelephoneInfo PhoneLocationType="7" PhoneTechType="3" PhoneNumber="-" FormattedInd="1"/>
+                           <Email>[FILTERED]</Email>
+                        </CompanyInfo>
+                     </Profile>
+                  </ProfileInfo>
+                  <ProfileInfo>
+                     <UniqueID ID="TECNP" Type="4" ID_Context="Company"/>
+                     <Profile ProfileType="3">
+                        <CompanyInfo>
+                           <CompanyName>TechnipFMC</CompanyName>
+                           <AddressInfo>
+                              <StateProv/>
+                              <CountryName/>
+                           </AddressInfo>
+                           <TelephoneInfo PhoneLocationType="7" PhoneTechType="1" PhoneNumber="000000" FormattedInd="0"/>
+                        </CompanyInfo>
+                     </Profile>
+                  </ProfileInfo>
+               </Profiles>
+            </ResGuest>
+         </ResGuests>
+         <ResGlobalInfo>
+            <HotelReservationIDs>
+               <HotelReservationID ResID_Value="1055984656" ResID_Type="14" ResID_Source="TRAVELCLICK"/>
+               <HotelReservationID ResID_Value="WWVYWY" ResID_Type="22" ResID_Source="SABRE"/>
+            </HotelReservationIDs>
+         </ResGlobalInfo>
+      </HotelReservation>
+   </HotelReservations>
+</OTA_HotelResNotifRQ>
+
+</soapenv:Body>
+</soapenv:Envelope>
